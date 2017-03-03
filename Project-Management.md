@@ -19,11 +19,21 @@ The Bayes Impact team implemented week long sprints following Scrum to rapidly i
 * **Daily Standups** - We started each morning with a brief 15-minute meeting where each member of the team would discuss what they accomplished the day before, what they planned to accomplish on the current day, their goal for the sprint, and any blockers they may be experiencing. 
 * **Sprint Review and Planning** - At the end of our sprints, we would go demo the current state of the MVP with input of latest use feedback from the design team, sort open items by either adding them to the next sprint or discarding them if they are not a priority, and determine priority items for the following sprint.
 
+**Project Milestones**
+We split the project up into three parallel pipelines: Data processing, front end development, and user interface & user experience.
+ 
+
+
+[image]
+
+We split the project up into three parallel pipelines: Data processing, front end development, and user interface / user experience and design development. 
+
+
 **Tools**
 
 We used many project management tools to collaborate on Project Noah:
-* **Slack**-
-* **Trello**-
-* **Google Drive**-
-* **Balsamic**-
-* **Sketch**-
+* **Slack**- Primary communication tool for the project collaborators.
+* **Trello**- Trello functions as a collaboration management tool to manage product backlog, track ticket progression, flag bugs and fixes, and to divide tasks between the team.
+* **Google Drive**- Our main method to transfer and store files, collaborate on documents and presentations, and manage our team folder. 
+* **Balsamic**- A low fidelity design mockup tool that allows clickable demos for user research and for defining product requirements. 
+* **Sketch**- A high fidelity deisgn mockup tool that we use in the latter half of the design process for user tests and as a guide for product development. 
