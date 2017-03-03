@@ -36,4 +36,3 @@ We used many project management tools to collaborate on Project Noah:
 * **Trello**- Trello functions as a collaboration management tool to manage product backlog, track ticket progression, flag bugs and fixes, and to divide tasks between the team.
 * **Google Drive**- Our main method to transfer and store files, collaborate on documents and presentations, and manage our team folder. 
 * **Balsamic**- A low fidelity design mockup tool that allows clickable demos for user research and for defining product requirements. 
-* **Sketch**- A high fidelity deisgn mockup tool that we use in the latter half of the design process for user tests and as a guide for product development. 
