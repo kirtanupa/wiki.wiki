@@ -1,4 +1,4 @@
-The Project Management page covers the Project Noah team, our Agile approach, project timeline, and management tools used.
+The Project Management page covers the Project Noah team, our Agile approach, project milestones, and management tools used.
 
 **Project Noah Team**
 
